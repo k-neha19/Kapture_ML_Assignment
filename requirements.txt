@@ -1,0 +1,14 @@
+# LLM finetuning (Part A + Part B)
+# Compatible with Google Colab T4 and local Python 3.8+
+
+transformers>=4.36.0
+datasets>=2.14.0
+peft>=0.7.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0
+langdetect>=1.0.9
+pandas>=1.5.0
+tqdm>=4.65.0
+
+# Optional: torch is usually pre-installed on Colab
+# torch>=2.0.0
